@@ -1,15 +1,31 @@
 {
   "publicEnabled": true,
-  "about": "测试关于栏",
-  "notice": "测试公告",
+  "about": "Talk is cheap. Show me the code.<br>少说废话，放码过来",
+  "notice": "项目里的卡片可正常跳转<br>欢迎体验",
   "cards": [
     {
+      "visible": false,
+      "category": "AI宠物",
+      "name": "小c",
+      "desc": "loufung的AI小宠物，可识图，可聊天，可连续点击，使用Chrome浏览器或edge浏览器可解锁小c语言",
+      "link": "https://c.loufung.cn/",
+      "byline": "接入DeepSeek V4.1Flash1017大模型"
+    },
+    {
       "visible": true,
-      "category": "测试",
-      "name": "测试",
-      "desc": "测试",
-      "link": "",
-      "byline": "测试"
+      "category": "网页小钢琴",
+      "name": "钢琴",
+      "desc": "浏览器可以弹奏的小钢琴",
+      "link": "https://piano.loufung.cn/",
+      "byline": "由 如梦之魂お 提出"
+    },
+    {
+      "visible": true,
+      "category": "源码仓库",
+      "name": "GitHub",
+      "desc": "所有项目均开源，任何人可以修改复刻",
+      "link": "https://github.com/xiaociwei01",
+      "byline": "开源精神万岁"
     }
   ]
 }
