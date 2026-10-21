@@ -4,10 +4,10 @@
   "notice": "项目里的卡片可正常跳转<br>欢迎体验",
   "cards": [
     {
-      "visible": false,
+      "visible": true,
       "category": "AI宠物",
       "name": "小c",
-      "desc": "loufung的AI小宠物，可识图，可聊天，可连续点击，使用Chrome浏览器或edge浏览器可解锁小c语言",
+      "desc": "loufung的AI小宠物，需长按本体呼出本体使用",
       "link": "https://c.loufung.cn/",
       "byline": "接入DeepSeek V4.1Flash1017大模型"
     },
