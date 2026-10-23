@@ -4,7 +4,7 @@
   "notice": "项目里的卡片可正常跳转<br>欢迎体验",
   "cards": [
     {
-      "visible": true,
+      "visible": false,
       "category": "AI宠物",
       "name": "小c",
       "desc": "loufung的AI小宠物，需长按本体呼出本体使用",
