@@ -1,7 +1,7 @@
 {
   "publicEnabled": true,
   "about": "Talk is cheap. Show me the code.<br>少说废话，放码过来",
-  "notice": "项目里的卡片可正常跳转<br>欢迎体验",
+  "notice": "",
   "cards": [
     {
       "visible": false,
@@ -9,7 +9,7 @@
       "name": "小c",
       "desc": "loufung的AI小宠物，需长按本体呼出本体使用",
       "link": "https://c.loufung.cn/",
-      "byline": "接入DeepSeek V4.1Flash1017大模型"
+      "byline": "接入DeepSeek V4.1Flash1017及智谱GLM5.3flash大模型"
     },
     {
       "visible": true,
