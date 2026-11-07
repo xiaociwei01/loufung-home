@@ -1,0 +1,100 @@
+nohup: ignoring input
+2026-11-07T17:00:10Z INF Starting tunnel tunnelID=1342c9ed-12b1-45b0-936e-f8a9a33b3e85
+2026-11-07T17:00:10Z INF Version 2026.10.7 (Checksum c58722ac52388815f88ff29ac07f4a8dfd3dd5807af95206332b1e2aa4435794)
+2026-11-07T17:00:10Z INF GOOS: android, GOVersion: go1.27.3, GoArch: arm64
+2026-11-07T17:00:10Z INF Settings: map[cred-file:/data/data/com.termux/files/home/.cloudflared/1342c9ed-12b1-45b0-936e-f8a9a33b3e85.json credentials-file:/data/data/com.termux/files/home/.cloudflared/1342c9ed-12b1-45b0-936e-f8a9a33b3e85.json]
+2026-11-07T17:00:10Z INF Autoupdate frequency is set autoupdateFreq=86400000
+2026-11-07T17:00:10Z INF Generated Connector ID: 9a4d5e44-6677-44c4-bc1c-7ca1d73c2ac9
+2026-11-07T17:00:10Z INF Initial protocol quic
+2026-11-07T17:00:10Z INF ICMP proxy will use 192.168.1.106 as source for IPv4
+2026-11-07T17:00:10Z INF ICMP proxy will use fe80::469c:f026:baca:50b4 in zone wlan0 as source for IPv6
+2026-11-07T17:00:10Z WRN The user running cloudflared process has a GID (group ID) that is not within ping_group_range. You might need to add that user to a group within that range, or instead update the range to encompass a group the user is already in by modifying /proc/sys/net/ipv4/ping_group_range. Otherwise cloudflared will not be able to ping this network error="open /proc/sys/net/ipv4/ping_group_range: permission denied"
+2026-11-07T17:00:10Z WRN ICMP proxy feature is disabled error="cannot create ICMPv4 proxy: open /proc/sys/net/ipv4/ping_group_range: permission denied nor ICMPv6 proxy: bind: invalid argument"
+2026-11-07T17:00:11Z INF ICMP proxy will use 192.168.1.106 as source for IPv4
+2026-11-07T17:00:11Z INF ICMP proxy will use fe80::469c:f026:baca:50b4 in zone wlan0 as source for IPv6
+2026-11-07T17:00:11Z INF Starting metrics server on 127.0.0.1:20241/metrics
+2026-11-07T17:00:11Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.57
+2026-11-07T17:00:12Z INF Registered tunnel connection connIndex=0 connection=e70dc58d-abba-4b1b-beaa-d8ffb74da936 event=0 ip=198.41.192.57 location=lax05 protocol=quic
+2026-11-07T17:00:12Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=1 event=0 ip=198.41.200.113
+2026-11-07T17:00:13Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=2 event=0 ip=198.41.192.7
+2026-11-07T17:00:13Z INF Registered tunnel connection connIndex=1 connection=3838de60-472c-4afc-aa64-151ff330ac31 event=0 ip=198.41.200.113 location=lax13 protocol=quic
+2026-11-07T17:00:14Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=3 event=0 ip=198.41.200.13
+2026-11-07T17:00:15Z INF Registered tunnel connection connIndex=3 connection=04847a2c-1c75-4fad-bd66-e6442f77ef29 event=0 ip=198.41.200.13 location=lax13 protocol=quic
+2026-11-07T17:00:15Z INF Registered tunnel connection connIndex=2 connection=5f9e7d98-a24e-4dfa-8313-b1fbbca99dfe event=0 ip=198.41.192.7 location=lax12 protocol=quic
+2026-11-07T17:00:20Z INF +-------------------------------------------------------------------------------------+
+2026-11-07T17:00:20Z INF |                               CONNECTIVITY PRE-CHECKS                               |
+2026-11-07T17:00:20Z INF +-------------------------------------------------------------------------------------+
+2026-11-07T17:00:20Z INF |  COMPONENT         TARGET                     STATUS  DETAILS                       |
+2026-11-07T17:00:20Z INF |  DNS Resolution    region1.v2.argotunnel.com  PASS    DNS Resolved successfully     |
+2026-11-07T17:00:20Z INF |  DNS Resolution    region2.v2.argotunnel.com  PASS    DNS Resolved successfully     |
+2026-11-07T17:00:20Z INF |  UDP Connectivity  region1.v2.argotunnel.com  PASS    QUIC connection successful    |
+2026-11-07T17:00:20Z INF |  UDP Connectivity  region2.v2.argotunnel.com  PASS    QUIC connection successful    |
+2026-11-07T17:00:20Z INF |  TCP Connectivity  region1.v2.argotunnel.com  PASS    HTTP/2 connection successful  |
+2026-11-07T17:00:20Z INF |  TCP Connectivity  region2.v2.argotunnel.com  PASS    HTTP/2 connection successful  |
+2026-11-07T17:00:20Z INF |  Cloudflare API    api.cloudflare.com:443     PASS    API is reachable              |
+2026-11-07T17:00:20Z INF |                                                                                     |
+2026-11-07T17:00:20Z INF |  SUMMARY: Environment is healthy. cloudflared will use 'quic' as primary protocol.  |
+2026-11-07T17:00:20Z INF +-------------------------------------------------------------------------------------+
+2026-11-07T17:00:20Z INF precheck component="DNS Resolution" details="DNS Resolved successfully" run_id=b9c4e80f-595a-4ff6-93f2-56ce09d57e76 status=pass target=region1.v2.argotunnel.com
+2026-11-07T17:00:20Z INF precheck component="DNS Resolution" details="DNS Resolved successfully" run_id=b9c4e80f-595a-4ff6-93f2-56ce09d57e76 status=pass target=region2.v2.argotunnel.com
+2026-11-07T17:00:20Z INF precheck component="UDP Connectivity" details="QUIC connection successful" run_id=b9c4e80f-595a-4ff6-93f2-56ce09d57e76 status=pass target=region1.v2.argotunnel.com
+2026-11-07T17:00:20Z INF precheck component="UDP Connectivity" details="QUIC connection successful" run_id=b9c4e80f-595a-4ff6-93f2-56ce09d57e76 status=pass target=region2.v2.argotunnel.com
+2026-11-07T17:00:20Z INF precheck component="TCP Connectivity" details="HTTP/2 connection successful" run_id=b9c4e80f-595a-4ff6-93f2-56ce09d57e76 status=pass target=region1.v2.argotunnel.com
+2026-11-07T17:00:20Z INF precheck component="TCP Connectivity" details="HTTP/2 connection successful" run_id=b9c4e80f-595a-4ff6-93f2-56ce09d57e76 status=pass target=region2.v2.argotunnel.com
+2026-11-07T17:00:20Z INF precheck component="Cloudflare API" details="API is reachable" run_id=b9c4e80f-595a-4ff6-93f2-56ce09d57e76 status=pass target=api.cloudflare.com:443
+2026-11-07T17:00:20Z INF precheck complete hard_fail=false run_id=b9c4e80f-595a-4ff6-93f2-56ce09d57e76 suggested_protocol=quic
+2026-11-07T17:01:13Z WRN Serve tunnel error error="accept stream listener error: failed to accept QUIC stream: timeout: no recent network activity" connIndex=3 event=0 ip=198.41.200.13
+2026-11-07T17:01:13Z INF Retrying connection in up to 2s connIndex=3 event=0 ip=198.41.200.13
+2026-11-07T17:01:13Z WRN Serve tunnel error error="accept stream listener error: failed to accept QUIC stream: timeout: no recent network activity" connIndex=1 event=0 ip=198.41.200.113
+2026-11-07T17:01:13Z INF Retrying connection in up to 2s connIndex=1 event=0 ip=198.41.200.113
+2026-11-07T17:01:14Z WRN Connection terminated error="accept stream listener error: failed to accept QUIC stream: timeout: no recent network activity" connIndex=3
+2026-11-07T17:01:15Z WRN Connection terminated error="accept stream listener error: failed to accept QUIC stream: timeout: no recent network activity" connIndex=1
+2026-11-07T17:01:18Z WRN Serve tunnel error error="accept stream listener error: failed to accept QUIC stream: timeout: no recent network activity" connIndex=0 event=0 ip=198.41.192.57
+2026-11-07T17:01:18Z INF Retrying connection in up to 2s connIndex=0 event=0 ip=198.41.192.57
+2026-11-07T17:01:18Z ERR Serve tunnel error error="accept stream listener error: failed to accept QUIC stream: timeout: no recent network activity" connIndex=2 event=0 ip=198.41.192.7
+2026-11-07T17:01:18Z INF Retrying connection in up to 2s connIndex=2 event=0 ip=198.41.192.7
+2026-11-07T17:01:20Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.37
+2026-11-07T17:01:20Z ERR Connection terminated error="accept stream listener error: failed to accept QUIC stream: timeout: no recent network activity" connIndex=2
+2026-11-07T17:01:21Z INF Registered tunnel connection connIndex=0 connection=141a5e00-1495-4d5e-803b-184008a5bd2e event=0 ip=198.41.192.37 location=sin06 protocol=quic
+2026-11-07T17:01:27Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=2 event=0 ip=198.41.192.107
+2026-11-07T17:01:27Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=3 event=0 ip=198.41.200.193
+2026-11-07T17:01:27Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=1 event=0 ip=198.41.200.13
+2026-11-07T17:01:28Z INF Registered tunnel connection connIndex=3 connection=7e195071-1cdf-40e0-b0c1-f33ac551f616 event=0 ip=198.41.200.193 location=sin12 protocol=quic
+2026-11-07T17:01:28Z INF Registered tunnel connection connIndex=1 connection=505a2298-0fd3-4c76-9fa4-76791dca08ad event=0 ip=198.41.200.13 location=sin15 protocol=quic
+2026-11-07T17:01:28Z INF Registered tunnel connection connIndex=2 connection=70bb2a4b-3c9d-47d7-b93e-27eeb5083f88 event=0 ip=198.41.192.107 location=sin16 protocol=quic
+2026-11-07T17:02:08Z WRN Serve tunnel error error="accept stream listener error: failed to accept QUIC stream: timeout: no recent network activity" connIndex=0 event=0 ip=198.41.192.37
+2026-11-07T17:02:08Z INF Retrying connection in up to 2s connIndex=0 event=0 ip=198.41.192.37
+2026-11-07T17:02:10Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.227
+2026-11-07T17:02:14Z WRN Serve tunnel error error="datagram manager error: timeout: no recent network activity" connIndex=1 event=0 ip=198.41.200.13
+2026-11-07T17:02:14Z INF Retrying connection in up to 2s connIndex=1 event=0 ip=198.41.200.13
+2026-11-07T17:02:15Z WRN Connection terminated error="datagram manager error: timeout: no recent network activity" connIndex=1
+2026-11-07T17:02:15Z WRN Failed to dial a quic connection error="failed to dial to edge with quic: timeout: no recent network activity" connIndex=0 event=0 ip=198.41.192.227
+2026-11-07T17:02:15Z INF Retrying connection in up to 4s connIndex=0 event=0 ip=198.41.192.227
+2026-11-07T17:02:15Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.37
+2026-11-07T17:02:20Z WRN Serve tunnel error error="accept stream listener error: failed to accept QUIC stream: timeout: no recent network activity" connIndex=3 event=0 ip=198.41.200.193
+2026-11-07T17:02:20Z INF Retrying connection in up to 2s connIndex=3 event=0 ip=198.41.200.193
+2026-11-07T17:02:20Z WRN Connection terminated error="accept stream listener error: failed to accept QUIC stream: timeout: no recent network activity" connIndex=3
+2026-11-07T17:02:20Z WRN Failed to dial a quic connection error="failed to dial to edge with quic: timeout: no recent network activity" connIndex=0 event=0 ip=198.41.192.37
+2026-11-07T17:02:20Z INF Retrying connection in up to 8s connIndex=0 event=0 ip=198.41.192.37
+2026-11-07T17:02:26Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.167
+2026-11-07T17:02:27Z INF Registered tunnel connection connIndex=0 connection=63c33caf-eb99-4f69-9cce-e6f3a7e43955 event=0 ip=198.41.192.167 location=sin16 protocol=quic
+2026-11-07T17:02:34Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=3 event=0 ip=198.41.200.13
+2026-11-07T17:02:34Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=1 event=0 ip=198.41.200.73
+2026-11-07T17:02:37Z INF Registered tunnel connection connIndex=1 connection=a725cca0-ff70-4182-bde2-fa9790fcd625 event=0 ip=198.41.200.73 location=sin11 protocol=quic
+2026-11-07T17:02:38Z INF Registered tunnel connection connIndex=3 connection=f0c58a9d-e13b-458c-b7ec-e6c15c432aa0 event=0 ip=198.41.200.13 location=sin12 protocol=quic
+2026-11-07T17:02:48Z WRN Serve tunnel error error="accept stream listener error: failed to accept QUIC stream: timeout: no recent network activity" connIndex=0 event=0 ip=198.41.192.167
+2026-11-07T17:02:48Z INF Retrying connection in up to 2s connIndex=0 event=0 ip=198.41.192.167
+2026-11-07T17:02:49Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.67
+2026-11-07T17:02:51Z INF Registered tunnel connection connIndex=0 connection=1b26c684-241d-4c4d-8de8-b32e0d938815 event=0 ip=198.41.192.67 location=sin19 protocol=quic
+2026-11-07T17:08:04Z INF Initiating graceful shutdown due to signal terminated ...
+2026-11-07T17:08:04Z INF Retrying connection in up to 2s connIndex=2 event=0 ip=198.41.192.107
+2026-11-07T17:08:04Z INF Retrying connection in up to 2s connIndex=3 event=0 ip=198.41.200.13
+2026-11-07T17:08:04Z INF Retrying connection in up to 2s connIndex=1 event=0 ip=198.41.200.73
+2026-11-07T17:08:04Z ERR Connection terminated connIndex=2
+2026-11-07T17:08:04Z ERR Connection terminated connIndex=3
+2026-11-07T17:08:04Z ERR Connection terminated connIndex=1
+2026-11-07T17:08:04Z INF Retrying connection in up to 2s connIndex=0 event=0 ip=198.41.192.67
+2026-11-07T17:08:04Z ERR Connection terminated connIndex=0
+2026-11-07T17:08:04Z ERR no more connections active and exiting
+2026-11-07T17:08:04Z INF Tunnel server stopped
+2026-11-07T17:08:04Z INF Metrics server stopped
